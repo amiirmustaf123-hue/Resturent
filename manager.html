@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manager Dashboard</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <header class="manager-header">
+      <img src="Logo.png.png" alt="Restaurant logo" class="logo" />
+      <div>
+        <h1>Royal Taste</h1>
+        <p>Manager Dashboard</p>
+      </div>
+      <a href="Menu.html">View Restaurant Site</a>
+    </header>
+    <main>
+      <section>
+        <h1>Manager Dashboard</h1>
+        <div class="dashboard-stats" id="dashboard-stats"></div>
+        <h2>Order History</h2>
+        <div id="status-counts"></div>
+        <div id="orders-list"></div>
+        <label for="status-filter">Kala shaandhee dalabyada:</label>
+        <select id="status-filter">
+          <option value="All">Dhammaan dalabyada</option>
+          <option value="Received">Received</option>
+          <option value="Preparing">Preparing</option>
+          <option value="Ready">Ready</option>
+        </select>
+        <div id="orders-list"></div>
+      </section>
+    </main>
+    <footer class="manager-footer">
+      <p>&copy; 2026 Royal Taste. Manager Dashboard</p>
+    </footer>
+    <script src="manager.js"></script>
+  </body>
+</html>

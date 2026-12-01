@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Website Registration</title>
+  </head>
+  <link rel="stylesheet" href="Style.css" />
+
+  <body>
+    <script src="script.js"></script>
+    <header>
+      <h1>Restaurant Website Setup</h1>
+      <p>Register your restaurant to get started</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Restaurant Information</h2>
+
+        <form>
+          <label for="restaurant-name">Restaurant name</label>
+          <input
+            type="text"
+            id="restaurant-name"
+            name="restaurantName"
+            placeholder="Enter your restaurant name"
+            required
+          />
+
+          <br /><br />
+
+          <label for="owner-name">Owner's name</label>
+          <input
+            type="text"
+            id="owner-name"
+            name="ownerName"
+            placeholder="Enter the owner's name"
+            required
+          />
+
+          <br /><br />
+
+          <label for="">Business email</label>
+          <input
+            type="email"
+            id="business-email"
+            name="businessEmail"
+            placeholder="name@example.com"
+            required
+          />
+
+          <br /><br />
+
+          <label for="phone">Business phone</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter phone number"
+            required
+          />
+
+          <br /><br />
+
+          <label for="address">Restaurant address</label>
+          <input
+            type="text"
+            id="address"
+            name="address"
+            placeholder="City and street"
+            required
+          />
+
+          <br /><br />
+
+          <label for="restaurant-type">Restaurant type</label>
+          <select id="restaurant-type" name="restaurantType" required>
+            <option value="">Choose a type</option>
+            <option value="somali">Somali food</option>
+            <option value="italian">Italian food</option>
+            <option value="fast-food">Fast food</option>
+            <option value="cafe">Cafe</option>
+            <option value="other">Other</option>
+          </select>
+
+          <br /><br />
+
+          <label for="description">About the restaurant</label>
+          <br />
+          <textarea
+            id="description"
+            name="description"
+            rows="5"
+            placeholder="Describe your restaurant and the food you serve"
+          ></textarea>
+
+          <br /><br />
+
+          <label for="logo">Restaurant logo</label>
+          <input type="file" id="logo" name="logo" accept="image/*" />
+
+          <br /><br />
+
+          <button type="submit">Register Restaurant</button>
+        </form>
+      </section>
+      <p>
+        Already have an account?
+        <a href="Login.html">Log in</a>
+      </p>
+    </main>
+
+    <footer>
+      <p>Copyright 2026 — Restaurant Website</p>
+    </footer>
+  </body>
+</html>

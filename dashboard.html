@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <body>
+    <script src="script.js"></script>
+    <main class="dashboard">
+      <header class="dashboard-header">
+        <div>
+          <h1>Student Dashboard</h1>
+          <p>Welcome back, student!</p>
+        </div>
+        <a class="dashboard-button" href="login.html">Log out</a>
+      </header>
+
+      <nav class="dashboard-nav">
+        <a href="#overview">Overview</a>
+        <a href="#courses">My Courses</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#profile">My Profile</a>
+      </nav>
+
+      <section id="overview">
+        <h2>Overview</h2>
+        <div class="dashboard-cards">
+          <article class="dashboard-card">
+            <h2>My Courses</h2>
+            <p>Waxaad halkan ka arki doontaa koorsooyinkaaga.</p>
+            <a class="dashboard-button" href="#courses">View courses</a>
+          </article>
+
+          <article class="dashboard-card">
+            <h2>Assignments</h2>
+            <p>Halkan waxaa ka muuqan doona shaqooyinka laguu diray.</p>
+            <a class="dashboard-button" href="#assignments">View assignments</a>
+          </article>
+
+          <article class="dashboard-card">
+            <h2>Schedule</h2>
+            <p>Ka eeg jadwalka casharradaada.</p>
+            <a class="dashboard-button" href="#schedule">View schedule</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="courses">
+        <h2>My Courses</h2>
+        <p>HTML &amp; CSS — In progress</p>
+      </section>
+
+      <section id="assignments">
+        <h2>Assignments</h2>
+        <p>Weli shaqo laguu diray halkan kuma jirto.</p>
+      </section>
+
+      <section id="schedule">
+        <h2>Schedule</h2>
+        <p>Jadwalka casharradaada halkan ayuu ka muuqan doonaa.</p>
+      </section>
+
+      <section id="profile">
+        <h2>My Profile</h2>
+        <p>Magaca iyo xogta ardayga halkan ayaa lagu muujin karaa.</p>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Place Your Order</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+
+  <body>
+    
+    <header class="site-header">
+      <img src="Logo.png.png" alt="Restaurant logo" class="logo" />
+
+      <nav class="main-nav">
+        <a href="menu.html">Home</a>
+        <a href="Menu.html">Menu</a>
+        <a href="menu.html#about">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="profile.html">Your Profile</a>
+      </nav>
+    </header>
+    <body>
+    
+    <main>
+      <section class="order-section">
+        <div id="server-data"></div>
+        <button type="button" id="reload-data">Reload server data</button>
+        <h1>Place Your Order</h1>
+        <p>Choose your meal and enter your delivery details.</p>
+
+        <form>
+          <label for="customer-name">Your name</label>
+          <input
+            type="text"
+            id="customer-name"
+            name="customerName"
+            placeholder="Enter your name"
+           
+          />
+
+          <label for="customer-phone">Phone number</label>
+          <input
+            type="tel"
+            id="customer-phone"
+            name="customerPhone"
+            placeholder="Enter your phone number"
+            
+          />
+
+          <label for="food">Choose your food</label>
+
+<select id="food" name="food" required>
+  <option value="">Select a meal</option>
+  
+</select>
+
+          <label for="quantity">Quantity</label>
+          <input
+            type="number"
+            id="quantity"
+            name="quantity"
+            min="1"
+            value="1"
+            required
+          />
+<p>Total: $<span id="order-total">0.00</span></p>
+          <label for="delivery-address">Delivery address</label>
+          <textarea
+            id="delivery-address"
+            name="deliveryAddress"
+            rows="4"
+            placeholder="Enter your delivery address"
+            required
+          ></textarea>
+
+          <label for="order-notes">Additional notes</label>
+          <textarea
+            id="order-notes"
+            name="orderNotes"
+            rows="3"
+            placeholder="Optional: any special instructions?"
+          ></textarea>
+
+         <button type="submit">Place Order</button>
+<div id="order-summary"></div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Restaurant Name. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
