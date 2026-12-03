@@ -17,3 +17,4 @@ Open `index.html` with Live Server.
 ## Note
 
 This is a frontend demo. Orders are stored in the browser using localStorage.
+Git practice: testing changes on a separate branch.
